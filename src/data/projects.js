@@ -88,10 +88,11 @@ export const projects = [
     roles: ["sde"],
     github: "https://github.com/Aryan-Gupta-9044/ARFlashcards",
   },
-  {
+    {
     title: "Personal Vault",
-    description: "ONE LINE ABOUT WHAT IT DOES",
-    technologies: ["React", "Vite", "JavaScript"],
+    description:
+      "Secure document vault to organize and categorize personal files, with direct access to your Google Drive behind proper authentication.",
+    technologies: ["React", "Vite", "JavaScript", "Google Drive"],
     roles: ["fullstack"],
     github: "https://github.com/Aryan-Gupta-9044/Personal-Vault",
   },
