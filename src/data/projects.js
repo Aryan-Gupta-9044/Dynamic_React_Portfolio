@@ -55,7 +55,46 @@ export const projects = [
     roles: ["ai-ml", "dsa"],
     github: "https://github.com/Aryan-Gupta-9044/ai_solver_hub",
   },
-];
+
+{
+  title: "CampusDesk V2",
+  description:
+    "Cloud-based student management platform with Student, Teacher, Parent and Admin roles. Features account approval workflow, role-based dashboards, fee verification with receipts, attendance/results analytics and printable academic reports. Rules enforced in PostgreSQL with Row Level Security.",
+  tech: ["React 18", "Vite", "Supabase", "PostgreSQL", "Recharts", "GitHub Actions"],
+  github: "https://github.com/Aryan-Gupta-9044/CampusDesk-V2",
+  roles: ["fullstack"],
+},
+{
+  title: "StudentHub",
+  description:
+    "Student productivity platform with JWT auth, task and deadline tracking, a live dashboard and subject-wise statistics. Deployed through a full DevOps pipeline: Docker, Jenkins CI/CD, Terraform and AWS EC2 with automatic rollback.",
+  tech: ["React", "TypeScript", "Express", "Prisma", "PostgreSQL", "Docker", "Jenkins", "Terraform", "AWS"],
+  github: "https://github.com/Aryan-Gupta-9044/StudentHub",
+  roles: ["fullstack", "sde"],
+},
+{
+  title: "Task Manager (Spring Boot)",
+  description:
+    "Full-stack task manager with REST API, dashboard stats, filters, CSV export and a quote-of-the-day feature that calls an external API through the backend. Containerised with Docker and deployed on Render, with CI on GitHub Actions.",
+  tech: ["Spring Boot", "Spring MVC", "JPA", "PostgreSQL", "Docker", "GitHub Actions"],
+  github: "https://github.com/Aryan-Gupta-9044/Spring_Boot_project",
+  roles: ["fullstack", "sde"],
+},
+{
+  title: "AR Flashcards",
+  description:
+    "Android AR app: point at a printed animal card to see a 3D model with its name, a fact, sound, voice in English/Hindi/Tamil and a quiz. Falls back to a 3D viewer when AR is unavailable.",
+  tech: ["Unity 6", "Vuforia", "C#", "Android"],
+  github: "https://github.com/Aryan-Gupta-9044/ARFlashcards",
+  roles: ["sde"],
+},
+{
+  title: "Personal Vault",
+  description: "ONE LINE ABOUT WHAT IT DOES",
+  tech: ["React", "Vite", "JavaScript"],
+  github: "https://github.com/Aryan-Gupta-9044/Personal-Vault",
+  roles: ["fullstack"],
+}};
 
 // Coursework / DSA & DAA lab work carried over from the original portfolio so
 // nothing valid gets lost. Shown as two collapsible groups under Projects.
