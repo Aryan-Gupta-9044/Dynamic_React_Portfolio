@@ -141,9 +141,4 @@ vercel --prod     # promote to production
 
 `vercel.json` is already included for SPA routing. No environment variables are required.
 
-## Verified before delivery
 
-- Clean install + `npm run build` succeeds with no errors.
-- All 36 certificate file paths (18 certs × thumbnail + full file) resolve on disk.
-- All 5 project GitHub links are real, live repositories.
-- `oxlint` run over `src/` — no errors (a few stylistic hook warnings only, safe to ignore).
